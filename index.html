@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Suyog Gautam - Uprising Data Scientist Portfolio">
+    <title>Suyog Gautam | Portfolio</title>
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-logo">SG<span>.</span></div>
+        <div class="loader-bar"></div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container"></div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="navbar glass">
+            <a href="#hero" class="logo">SG<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section">
+            <canvas id="particles-canvas"></canvas>
+            <div class="hero-content container reveal">
+                <div class="hero-text">
+                    <h3>Hello, I'm</h3>
+                    <h1>Suyog Gautam</h1>
+                    <h2 class="typing-container">And I'm an uprising <span id="typing-text"></span><span class="cursor">|</span></h2>
+                    <p>I am passionate about analyzing data and building solutions to solve real-world problems.</p>
+                    <div class="hero-buttons">
+                        <a href="files/resume.pdf" class="btn primary-btn" download><i class="fas fa-download"></i> Download CV</a>
+                        <a href="#contact" class="btn secondary-btn glass">Contact Me</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image glass-panel">
+                    <!-- Placeholder: replace src with images/profile.jpg -->
+                    <img src="images/profile.jpg" alt="Suyog Gautam" loading="lazy">
+                    <div class="floating-shape shape-1"></div>
+                    <div class="floating-shape shape-2"></div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container reveal">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <div class="about-content">
+                    <div class="bio glass-panel">
+                        <h3>Get to know me!</h3>
+                        <p>I am an uprising Data Scientist eager to leverage data to drive decision-making. I enjoy working on data-centric projects and am constantly expanding my knowledge in machine learning and analytics.</p>
+                        <div class="personal-info">
+                            <p><strong>Email:</strong> suyog45gt@gmail.com</p>
+                            <p><strong>Phone:</strong> 9863406453</p>
+                            <p><strong>Location:</strong> Nepal</p>
+                            <p><strong>Availability:</strong> Open to work</p>
+                        </div>
+                    </div>
+                    <div class="timeline glass-panel">
+                        <h3>Experience & Education</h3>
+                        <div class="timeline-item">
+                            <div class="timeline-date">Present</div>
+                            <h4>Aspiring Data Scientist</h4>
+                            <p>Building foundational skills in data analysis, visualization, and web technologies.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">Recent</div>
+                            <h4>Student</h4>
+                            <p>Focusing on computer science, data structures, and hands-on academic projects.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Counters -->
+                <div class="stats-grid">
+                    <div class="stat-card glass-panel">
+                        <h3 class="counter" data-target="1">0</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <h3 class="counter" data-target="1">0</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <h3 class="counter" data-target="3">0</h3>
+                        <p>Certifications</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container reveal">
+                <h2 class="section-title">My <span>Skills</span></h2>
+                <div class="skills-wrapper">
+                    <!-- Technical Skills -->
+                    <div class="technical-skills glass-panel">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-box">
+                            <div class="skill-info"><span>Python</span><span>50%</span></div>
+                            <div class="progress-bar"><div class="progress" data-width="50%"></div></div>
+                        </div>
+                        <div class="skill-box">
+                            <div class="skill-info"><span>SQL / Databases</span><span>20%</span></div>
+                            <div class="progress-bar"><div class="progress" data-width="20%"></div></div>
+                        </div>
+                        <div class="skill-box">
+                            <div class="skill-info"><span>Web Development</span><span>25%</span></div>
+                            <div class="progress-bar"><div class="progress" data-width="25%"></div></div>
+                        </div>
+                    </div>
+                    <!-- Soft Skills (Circular) -->
+                    <div class="soft-skills glass-panel">
+                        <h3>Soft Skills</h3>
+                        <div class="circular-skills">
+                            <div class="circle" style="--percent: 90%;">
+                                <div class="inner">Analytical</div>
+                            </div>
+                            <div class="circle" style="--percent: 85%;">
+                                <div class="inner">Fast Learner</div>
+                            </div>
+                            <div class="circle" style="--percent: 95%;">
+                                <div class="inner">Problem Solving</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container reveal">
+                <h2 class="section-title">Featured <span>Projects</span></h2>
+                <div class="project-controls">
+                    <div class="search-box glass">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="project-search" placeholder="Search projects...">
+                    </div>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="web">Web App</button>
+                        <button class="filter-btn" data-filter="data">Data Science</button>
+                    </div>
+                </div>
+                <!-- Projects Grid injected via projects.js -->
+                <div class="projects-grid" id="projects-grid"></div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container reveal">
+                <h2 class="section-title">What I <span>Do</span></h2>
+                <div class="services-grid">
+                    <div class="service-card glass-panel">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>Data Analysis</h3>
+                        <p>Cleaning, processing, and analyzing data to extract meaningful insights.</p>
+                    </div>
+                    <div class="service-card glass-panel">
+                        <i class="fas fa-database"></i>
+                        <h3>Database Management</h3>
+                        <p>Designing and managing structured databases for efficient data storage.</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container reveal">
+                <h2 class="section-title">Get in <span>Touch</span></h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info glass-panel">
+                        <h3>Let's Talk</h3>
+                        <p>Feel free to reach out for collaborations, project inquiries, or just a friendly hello!</p>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>suyog45gt@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <span>9863406453</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nepal</span>
+                        </div>
+                    </div>
+                    <form id="contact-form" class="glass-panel">
+                        <div class="input-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="subject" required placeholder=" ">
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" required placeholder=" " rows="5"></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn primary-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">SG<span>.</span></div>
+                <div class="footer-socials">
+                    <a href="https://github.com/suyog45gt"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.linkedin.com/in/suyog-gautam-544637322/"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <p class="copyright">
+                &copy; <span id="year"></span> Suyog Gautam. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="glass" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal glass">
+        <div class="modal-content glass-panel">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/particles.js"></script>
+    <script src="js/typing.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
